@@ -31,5 +31,5 @@ Zawiera ćwiczenia z ancestors, descendants, siblings oraz find().
 ## Pliki
 - index.html  
 - style.css  
-- app.js  
+- script.js  
 - README.md
