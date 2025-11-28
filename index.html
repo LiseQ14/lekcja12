@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>jQuery Traversing</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <h1>jQuery Traversing</h1>
+
+    <div id="main">
+        <div id="box1">
+            <p class="text">Akapit w box1</p>
+            <div id="innerBox">
+                <p class="text target">Kliknij ten akapit</p>
+                <span>Tekst w span</span>
+            </div>
+        </div>
+
+        <div id="box2">
+            <p>Kolejny akapit</p>
+            <span>Span w box2</span>
+        </div>
+
+        <ul id="nestedList">
+            <li>Element 1</li>
+            <li>Element 2</li>
+            <li>Element 3</li>
+        </ul>
+
+        <div id="links">
+            <a href="https://google.com">Google</a>
+            <a href="https://wikipedia.org">Wikipedia</a>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button id="showParentsBtn">Pokaż przodków .target</button>
+        <button id="showChildrenBtn">Pokaż dzieci #box1</button>
+    </div>
+
+    <div id="output"></div>
+
+</body>
+
+</html>

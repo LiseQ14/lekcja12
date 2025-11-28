@@ -1,0 +1,24 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+div, p, span, li {
+    padding: 6px;
+    margin: 4px;
+    border: 1px solid #ccc;
+}
+
+.active {
+    background: lightblue;
+}
+
+.highlight {
+    background: yellow;
+}
+
+#output {
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid black;
+}
